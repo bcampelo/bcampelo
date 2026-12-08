@@ -1,10 +1,11 @@
 # Oi, eu sou o Breno Campelo
 
-Engenheiro de software em formação, de Rio Branco, Acre. Estudo Sistemas de Informação na UFAC e participo do Web Academy, programa avançado de desenvolvimento web da Motorola. Trabalho principalmente com back-end em Java e Spring Boot. Uso agentes de IA para programar todos os dias.
+Engenheiro de software em formação, de Rio Branco, Acre. Estudo Sistemas de Informação na UFAC e concluí o Web Academy, programa avançado de desenvolvimento web da Motorola. Trabalho principalmente com back-end em Java e Spring Boot. Uso agentes de IA para programar todos os dias.
 
 ## Experiência
 
-- **Web Academy (Motorola)** · Desenvolvedor full stack (atual). Construo um sistema full stack para uma startup, principalmente com Java e Apache POI.
+- **Web Academy (Motorola)** · Desenvolvedor full stack (mar a nov de 2026). Construí um sistema full stack para uma startup. Ferramentas: Java, Spring Boot e Apache POI.
+- **Amazon Eco-Hack** · Vencedor da trilha de melhor código offline-first, com o BioAmazon IA (hackathon com Gemma).
 - **Versa** · Fundador (2026 até hoje). Agência digital. Sites, automações e marketing para negócios locais.
 - **Sabor Acreano** · Social media (fev a dez de 2025).
 
