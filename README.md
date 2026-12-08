@@ -1,32 +1,32 @@
-# Hi, I'm Breno Campelo
+# Oi, eu sou o Breno Campelo
 
-Software engineer in training from Rio Branco, Acre, Brazil. I study Information Systems at UFAC and I'm part of Web Academy, an advanced web development program by Motorola. I mostly work on the back end with Java and Spring Boot, and I use AI coding agents every day as part of how I build software.
+Engenheiro de software em formação, de Rio Branco, Acre. Estudo Sistemas de Informação na UFAC e participo do Web Academy, programa avançado de desenvolvimento web da Motorola. Trabalho principalmente com back-end em Java e Spring Boot. Uso agentes de IA para programar todos os dias.
 
-## Experience
+## Experiência
 
-- **Web Academy (Motorola)** · Full stack developer (present). Building a full stack system for a startup, mainly with Java and Apache POI.
-- **Versa** · Founder (2026 – present). Digital agency. Websites, automations and marketing for local businesses.
-- **Sabor Acreano** · Social media (Feb – Dec 2025).
+- **Web Academy (Motorola)** · Desenvolvedor full stack (atual). Construo um sistema full stack para uma startup, principalmente com Java e Apache POI.
+- **Versa** · Fundador (2026 até hoje). Agência digital. Sites, automações e marketing para negócios locais.
+- **Sabor Acreano** · Social media (fev a dez de 2025).
 
-## Languages and Tools
+## Linguagens e Ferramentas
 
-**Daily**
+**Uso no dia a dia**
 
 <img src="https://skillicons.dev/icons?i=java,spring,git,github,mysql,idea,postman" alt="Java, Spring, Git, GitHub, MySQL, IntelliJ IDEA, Postman">
 
-**Have worked with**
+**Já trabalhei com**
 
 <img src="https://skillicons.dev/icons?i=js,ts,react,html,css,tailwind,nodejs,vite,threejs,python,flask,swift,vscode,figma" alt="JavaScript, TypeScript, React, HTML, CSS, Tailwind, Node.js, Vite, Three.js, Python, Flask, Swift, VS Code, Figma">
 
-**AI tools:** Claude Code, Kiro, Codex, Gemini CLI
+**Ferramentas de IA:** Claude Code, Kiro, Codex, Gemini CLI
 
-## Projects
+## Projetos
 
-- **[Notchestra](https://github.com/bcampelo/notchestra)** · Native macOS app that coordinates AI coding agents. One agent writes the code, another reviews it, and you follow everything from the notch. Swift, SwiftUI.
-- **[BioAmazon IA](https://github.com/bcampelo/amazonia-bio)** · Açaí traceability with on-device AI (Gemma). Offline-first PWA with a Flask backend. Hackathon winner.
-- **[Sampaio & Gonçalves](https://github.com/bcampelo/sampaioegoncalves-adv-26)** · Website for a law firm, built for a real client. React, TypeScript, GSAP, Three.js.
-- **[campelodev-vagas](https://github.com/bcampelo/campelodev-vagas)** · Bot that finds junior and internship job posts and sends them to a Discord server. Node.js, GitHub Actions.
+- **[Notchestra](https://github.com/bcampelo/notchestra)** · App nativo para macOS que coordena agentes de IA de programação. Um agente escreve o código, outro revisa, e você acompanha tudo pelo notch. Swift, SwiftUI.
+- **[BioAmazon IA](https://github.com/bcampelo/amazonia-bio)** · Rastreabilidade de açaí com IA no próprio dispositivo (Gemma). PWA offline-first com backend em Flask. Vencedor de hackathon.
+- **[Sampaio & Gonçalves](https://github.com/bcampelo/sampaioegoncalves-adv-26)** · Site de um escritório de advocacia, feito para um cliente real. React, TypeScript, GSAP, Three.js.
+- **[campelodev-vagas](https://github.com/bcampelo/campelodev-vagas)** · Bot que busca vagas júnior e de estágio e envia para um servidor do Discord. Node.js, GitHub Actions.
 
-## Contact
+## Contato
 
 [LinkedIn](https://www.linkedin.com/in/brenocampelo) · [Instagram](https://instagram.com/campelodev) · [brenoccfilho@gmail.com](mailto:brenoccfilho@gmail.com)
